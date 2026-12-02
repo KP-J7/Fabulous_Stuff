@@ -31,7 +31,7 @@ int main() {
                 mi = a[i][j];
         }
     }
-    cout << "Modified arry:" << endl;
+    cout << "Modified array:" << endl;
     for (int i = 0; i < n1; i++) {
         for (int j = 0; j < n2; j++) {
             if (a[i][j] == ma)
