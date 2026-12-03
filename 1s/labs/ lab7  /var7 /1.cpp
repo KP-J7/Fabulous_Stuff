@@ -8,7 +8,7 @@ int main(){
     cin>>n;
     int* a=new int[n];
     for (int i=0;i<n;i++){
-        a[i]=rand()%100+1;
+        a[i]=rand()%(200+1)-100;
     }
     for (int i=0;i<n;i++){
         cout<<a[i]<<" ";
@@ -25,6 +25,6 @@ int main(){
     cout<<"Negative:"<<nc<<endl;
     cout<<"Zero:"<<zc<<endl;
     cout<<"Positive:"<<pc<<endl;
-    delete a[];
+    delete[]a;
     return 0;
 }
